@@ -1,0 +1,27 @@
+category,module,status,listed_source,resolved_path
+Экран и подсветка (20),panel-nt36672c-truly2-fhdp-dsi-vdo-90hz,не твой,D/drivers/gpu/drm/panel/panel-nt36672c-truly2-fhdp-dsi-vdo-90hz.c,kernel_device_modules-6.6/drivers/gpu/drm/panel/panel-nt36672c-truly2-fhdp-dsi-vdo-90hz.c
+Экран и подсветка (20),panel-nt36672c-tianma-fhdp-dsi-vdo-90hz,не твой,D/drivers/gpu/drm/panel/panel-nt36672c-tianma-fhdp-dsi-vdo-90hz.c,kernel_device_modules-6.6/drivers/gpu/drm/panel/panel-nt36672c-tianma-fhdp-dsi-vdo-90hz.c
+Экран и подсветка (20),panel-nt36672d-tianma-fhdp-dsi-vdo-90hz,не твой,D/drivers/gpu/drm/panel/panel-nt36672d-tianma-fhdp-dsi-vdo-90hz.c,kernel_device_modules-6.6/drivers/gpu/drm/panel/panel-nt36672d-tianma-fhdp-dsi-vdo-90hz.c
+Экран и подсветка (20),panel-ft8722-tianma-fhdp-dsi-vdo-90hz,не твой,D/drivers/gpu/drm/panel/panel-ft8722-tianma-fhdp-dsi-vdo-90hz.c,kernel_device_modules-6.6/drivers/gpu/drm/panel/panel-ft8722-tianma-fhdp-dsi-vdo-90hz.c
+Экран и подсветка (20),mtk-mml,не нужен,D/drivers/gpu/drm/mediatek/mml/mtk-mml-driver.c,kernel_device_modules-6.6/drivers/gpu/drm/mediatek/mml/mtk-mml-driver.c
+Экран и подсветка (20),mediatek-drm-gateic,не нужен,D/drivers/gpu/drm/panel/mtk_drm_gateic.c,kernel_device_modules-6.6/drivers/gpu/drm/panel/mtk_drm_gateic.c
+Тач (3),camellia-ft8722-ts,не твой,D/drivers/input/touchscreen/camellia_ft8722/focaltech_core.c,kernel_device_modules-6.6/drivers/input/touchscreen/camellia_ft8722/focaltech_core.c
+Звук (11),mtk-sp-spk-amp,не нужен,D/sound/soc/mediatek/common/mtk-sp-spk-amp.c,kernel_device_modules-6.6/sound/soc/mediatek/common/mtk-sp-spk-amp.c
+Звук (11),snd-soc-rt5509,не нужен,D/sound/soc/codecs/rt5509.c,kernel_device_modules-6.6/sound/soc/codecs/rt5509.c
+Камера и вспышка (17),camera_wpe_isp6s,не нужен,~/cameraisp/wpe/isp_6s/camera_wpe.c,kernel_device_modules-6.6/drivers/misc/mediatek/cameraisp/wpe/isp_6s/camera_wpe.c
+Модем (10),ccci_cldma,не нужен,~/eccci/hif/ccci_hif_cldma.c,kernel_device_modules-6.6/drivers/misc/mediatek/eccci/hif/ccci_hif_cldma.c
+Датчики и сопроцессоры (11),mtk-mbox-mailbox,не нужен,D/drivers/mailbox/mtk-mbox-mailbox.c,kernel_device_modules-6.6/drivers/mailbox/mtk-mbox-mailbox.c
+Датчики и сопроцессоры (11),mtk-ise-mailbox,не нужен,D/drivers/mailbox/mtk-ise-mailbox.c,kernel_device_modules-6.6/drivers/mailbox/mtk-ise-mailbox.c
+Датчики и сопроцессоры (11),ise_lpm,не нужен,~/ise_lpm/ise_lpm.c,kernel_device_modules-6.6/drivers/misc/mediatek/ise_lpm/ise_lpm.c
+"Зарядка, батарея, Type-C (18)",mtk_hvbpc,не нужен,D/drivers/power/supply/mtk_hvbp.c,kernel_device_modules-6.6/drivers/power/supply/mtk_hvbp.c
+USB (10),mtu3,не нужен,D/drivers/usb/mtu3/mtu3_plat.c,kernel_device_modules-6.6/drivers/usb/mtu3/mtu3_plat.c
+USB (10),xhci-mtk-hcd-v2,не нужен,~/usb/usb_xhci/xhci-mtk.c,kernel_device_modules-6.6/drivers/misc/mediatek/usb/usb_xhci/xhci-mtk.c
+Питание (14),extdev_io_class,не нужен,~/subpmic/extdev_io_class.c,kernel_device_modules-6.6/drivers/misc/mediatek/subpmic/extdev_io_class.c
+Температура и ограничение мощности (10),pmic_lvsys_notify,не нужен,~/power_throttling/pmic_lvsys_notify.c,kernel_device_modules-6.6/drivers/misc/mediatek/power_throttling/pmic_lvsys_notify.c
+"Тактирование, выводы, шины (27)",spi_slave,не нужен,~/spi_slave_drv/spi_slave.c,kernel_device_modules-6.6/drivers/misc/mediatek/spi_slave_drv/spi_slave.c
+Оперативная память и IOMMU (17),emi-mpu-v2,не нужен,D/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-mpu-v2.c,kernel_device_modules-6.6/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-mpu-v2.c
+Оперативная память и IOMMU (17),emi-mpu-hook-v1,не нужен,D/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-mpu-hook-v1.c,kernel_device_modules-6.6/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-mpu-hook-v1.c
+Оперативная память и IOMMU (17),emi-slb,не нужен,D/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-slb.c,kernel_device_modules-6.6/drivers/memory/mediatek/emi_legacy/emi_legacy_v2/emi-slb.c
+Защищённая среда (13),mcDrvModule-ffa,не нужен,D/drivers/tee/gud/600/MobiCoreDriver/main.c,kernel_device_modules-6.6/drivers/tee/gud/600/MobiCoreDriver/main.c
+Защищённая среда (13),gzvm,не нужен,arch/arm64/geniezone/vm.c,arch/arm64/geniezone/vm.c
+"Сторож, перезагрузка, журналы (19)",device-apc-mt6765,не нужен,D/drivers/soc/mediatek/devapc/devapc-mt6765.c,kernel_device_modules-6.6/drivers/soc/mediatek/devapc/devapc-mt6765.c
