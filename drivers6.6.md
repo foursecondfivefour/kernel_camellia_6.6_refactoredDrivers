@@ -92,13 +92,13 @@ YouTube у тебя работал, значит интернет был. Чер
 | `camellia-nt36672c-ts` | тач Novatek NT36672C/D, твой | `D/drivers/input/touchscreen/camellia_nt36672c/` | 8453 | только на 4.14, на 6.6 ещё старый |
 | `camellia-ft8722-ts` | тач FocalTech FT8722 | `D/drivers/input/touchscreen/camellia_ft8722/` | 12425 | нет |
 | `camellia-xiaomi-touch` | интерфейс Xiaomi: игровой режим, чувствительность, жесты | `D/drivers/input/touchscreen/camellia_xiaomi_touch/xiaomi_touch.c` | 548 | нет |
-| `camellia_fs1815` | усилитель динамика FS1815, наш новый драйвер | `D/sound/soc/mediatek/camellia_fs1815/` | 613 | да, было 4026 вместе с заголовками |
+| `camellia_fs1815` | усилитель динамика FS1815, vendor-версия | `D/sound/soc/mediatek/camellia_fs1815/` | см. vendor-файлы | нет, переписывание не выполнено |
 | `camellia_aw87559` | усилитель динамика AW87559 | `D/sound/soc/mediatek/camellia_aw87559/aw87559.c` | 437 | не нужно, уже короткий |
 | `camellia_main_lens` | автофокус основной камеры | `~/lens/camellia_main/` | 15754 | нет |
 | `camellia-vcodec` | аппаратное видео: декодер и кодер | `D/drivers/media/platform/camellia_vcodec/` | 15947 | нет |
 | `camellia_goodix_fp` | отпечаток: внутри оба датчика, Goodix и FPC1022 | `D/drivers/input/fingerprint/camellia_goodix/` | 2739 | нет |
 | `camellia_mt_charger` | старые имена ac и usb для прошивки и ограничение нагрева | `D/drivers/power/supply/` | 565 | нет |
-| `camellia_cpumaxfreq` | файл /proc/cpumaxfreq | `D/drivers/misc/camellia_cpumaxfreq/camellia_cpumaxfreq.c` | 38 | нет |
+| `camellia_cpumaxfreq` | файл /proc/cpumaxfreq | `D/drivers/misc/camellia_cpumaxfreq/camellia_cpumaxfreq.c` | 38 | частично: cleanup, полный rewrite не выполнен |
 | `camellia_ion` | старый интерфейс ION для библиотек прошивки | `D/drivers/misc/camellia_ion/camellia_ion.c` | 910 | нет |
 | `camellia_stubs` | заглушки функций, нужны камере и вспышке | `D/drivers/misc/camellia_stubs/camellia_stubs.c` | 81 | нет |
 
